@@ -5,7 +5,7 @@
 window.TL_CONFIG = {
   // PostHog (analítica propia: embudos, grabaciones de sesión, mapas de calor, test A/B)
   // Crea el proyecto en https://eu.posthog.com y pega aquí la "Project API key" (empieza por phc_)
-  POSTHOG_KEY: "",
+  POSTHOG_KEY: "phc_D8Hb6Bqw3b77audS9KAbH24vSCRh3T6w7oGHD3eZ2rah",
   POSTHOG_HOST: "https://eu.i.posthog.com",
 
   // Píxel de Meta (opcional, para optimizar anuncios a "Lead" y "Schedule")
