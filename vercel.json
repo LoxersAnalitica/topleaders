@@ -1,0 +1,10 @@
+{
+  "cleanUrls": true,
+  "redirects": [
+    { "source": "/llamada", "destination": "/gracias?src=pdf#agenda", "permanent": false },
+    { "source": "/sesion", "destination": "/gracias?src=wa#agenda", "permanent": false }
+  ],
+  "headers": [
+    { "source": "/guia-50-objeciones.pdf", "headers": [{ "key": "Cache-Control", "value": "public, max-age=3600" }] }
+  ]
+}

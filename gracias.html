@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tu guía está en camino · Top Leaders Real Estate</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+<style>
+.steps{display:flex;gap:10px;justify-content:center;margin:0 0 26px;flex-wrap:wrap}
+.step{font-size:12.5px;font-weight:800;letter-spacing:1px;text-transform:uppercase;padding:8px 14px;border-radius:99px;border:1.5px solid var(--line);color:var(--g2)}
+.step.done{border-color:#2f7d4a;color:#7fd39a}
+.step.now{background:var(--r);border-color:var(--r);color:#fff}
+.ty{text-align:center;max-width:980px;margin:0 auto}
+.ty h1{font-size:clamp(28px,4.2vw,46px);line-height:1.08;font-weight:900;margin:10px 0 14px}
+.ty h1 span{color:var(--r)}
+.ty .sub{font-size:18px;color:#d8d8d8;margin:0 auto 28px;max-width:640px}
+.vsl{aspect-ratio:16/9;background:#000;border-radius:12px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.vsl iframe,.vsl video{width:100%;height:100%;border:0;display:block}
+.gets{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:30px 0 0;text-align:left}
+.gets div{background:var(--k3);border-radius:10px;padding:18px;font-size:14.5px;color:#ddd}
+.gets b{display:block;color:#fff;font-size:15.5px;margin-bottom:4px}
+#agenda{scroll-margin-top:20px}
+.cal{background:#fff;border-radius:14px;min-height:640px;overflow:hidden;margin-top:28px}
+.nocal{padding:40px 24px;text-align:center;color:#333}
+.dl{display:flex;align-items:center;justify-content:space-between;gap:18px;background:var(--soft);border-radius:12px;padding:20px 22px;max-width:820px;margin:0 auto}
+.dl img{width:64px;border-radius:3px;box-shadow:0 8px 18px rgba(0,0,0,.2)}
+.dl .btn{width:auto;margin:0;padding:13px 20px;font-size:15px;background:var(--k);box-shadow:none}
+.who{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center;text-align:left;margin:6px 0 52px}
+.who-img{display:flex;justify-content:center}
+.frame{position:relative;width:100%;max-width:330px}
+.frame:before{content:"";position:absolute;inset:0;transform:translate(14px,14px);border:2px solid var(--r);border-radius:14px}
+.frame img{position:relative;width:100%;border-radius:14px;box-shadow:0 30px 70px rgba(0,0,0,.55)}
+.who-txt{padding-bottom:0}
+.who-txt h1{margin-top:0}
+@media (max-width:900px){.who{grid-template-columns:1fr;gap:30px;text-align:center}.frame{max-width:210px}.who-txt .btn{margin:0 auto!important}}
+@media (max-width:900px){.gets{grid-template-columns:1fr}.dl{flex-direction:column;text-align:center}}
+</style>
+<script src="/config.js"></script>
+<script src="/tl.js"></script>
+</head>
+<body style="background:var(--k)">
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="/" aria-label="Top Leaders Real Estate"><span class="l1">TOP&#160;LE<svg viewBox="0 0 84 80" aria-hidden="true"><path fill-rule="evenodd" fill="#D7192A" d="M0 80 L42 0 L84 80 L64 80 L42 37 L20 80 Z"/><rect x="35" y="54" width="14" height="26" fill="#D7192A"/></svg>DERS</span><span class="l2">REAL ESTATE</span></a>
+</div></header>
+
+<main class="hero" style="padding-bottom:30px"><div class="wrap" style="display:block;padding-top:40px">
+  <div class="ty">
+    <div class="steps"><span class="step done">✓ Guía enviada</span><span class="step now">Paso 2: tu sesión 1:1</span></div>
+    <div class="k" id="hola">Tu guía va de camino a tu email y tu WhatsApp</div>
+    <div class="who">
+      <div class="who-img"><div class="frame"><img src="/img/pedro-retrato.jpg" alt="Pedro Pablo Castro"></div></div>
+      <div class="who-txt">
+        <h1>Antes de leerla: <span>¿te ayudo a aplicarla a tu zona?</span></h1>
+        <p class="sub">Soy Pedro. Reserva una sesión 1:1 gratuita de 30 minutos conmigo. Miramos cómo estás captando hoy y qué cambiar para que te lleguen más propietarios y los firmes en exclusiva.</p>
+        <a class="btn" href="#agenda" data-track="cta_ir_agenda_top" style="max-width:340px;margin:0">Elegir día y hora →</a>
+        <p style="margin:12px 0 0;font-size:14.5px;font-weight:700;color:#d8d8d8">Déjate la tarjeta en casa: no te venderemos nada.</p>
+      </div>
+    </div>
+
+    <div class="vsl" id="vsl" hidden></div>
+
+    <div class="gets">
+      <div><b>Tu diagnóstico</b>De dónde te llegan hoy los propietarios y dónde se te escapan las exclusivas.</div>
+      <div><b>Tu plan de 90 días</b>Qué tendrías que tener montado para captar de forma recurrente, sin puerta fría.</div>
+      <div><b>Sin compromiso</b>Si tiene sentido trabajar juntos, te lo cuento. Si no, te llevas el plan igualmente.</div>
+    </div>
+
+    
+  </div>
+
+  <div id="agenda" style="max-width:1000px;margin:0 auto">
+    <div class="cal" id="cal"><div class="nocal" id="nocal" hidden>
+      <p style="font-size:17px;font-weight:700;margin:0 0 6px">Escríbeme y buscamos hueco</p>
+      <p style="margin:0 0 18px;color:#666">Te respondo yo personalmente.</p>
+      <a class="btn" id="wa" data-track="cta_whatsapp" style="max-width:340px;margin:0 auto;background:#1fa855;box-shadow:none" target="_blank">Reservar por WhatsApp →</a>
+    </div></div>
+  </div>
+</div></main>
+
+<section style="padding:46px 0"><div class="wrap">
+  <div class="dl">
+    <div style="display:flex;gap:16px;align-items:center;text-align:left"><img src="/img/portada.jpg" alt=""><div><b style="font-size:16px">¿No te ha llegado la guía?</b><br><span style="color:#666;font-size:14px">Descárgala aquí directamente.</span></div></div>
+    <a class="btn" href="/guia-50-objeciones.pdf" target="_blank" data-track="descarga_directa">Descargar PDF</a>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <span>© 2026 Top Leaders Real Estate</span>
+  <span><a href="/privacidad">Privacidad y aviso legal</a></span>
+</div></footer>
+
+<script>
+(function () {
+  var C = window.TL_CONFIG || {}, qs = new URLSearchParams(location.search);
+  var lead = {}; try { lead = JSON.parse(sessionStorage.getItem("tl_lead") || "{}"); } catch (e) {}
+  var n = qs.get("n") || (lead.nombre || "").split(" ")[0];
+  if (n) document.getElementById("hola").textContent = n + ", tu guía va de camino a tu email y tu WhatsApp";
+  if (qs.get("src") === "pdf" || qs.get("src") === "wa") {
+    document.querySelector(".steps").hidden = true;
+    document.getElementById("hola").textContent = "Sesión 1:1 gratuita · 30 minutos";
+  }
+  tlTrack("gracias_vista", { src: qs.get("src") || "form" });
+
+  // Vídeo
+  if (C.VSL_URL) {
+    var box = document.getElementById("vsl"); box.hidden = false;
+    box.innerHTML = /\.mp4($|\?)/.test(C.VSL_URL)
+      ? '<video src="' + C.VSL_URL + '" controls playsinline preload="metadata"></video>'
+      : '<iframe src="' + C.VSL_URL + '" allow="autoplay; fullscreen" allowfullscreen></iframe>';
+    var v = box.querySelector("video");
+    if (v) { var hit = {}; v.addEventListener("play", function () { tlTrack("vsl_play"); });
+      v.addEventListener("timeupdate", function () { var p = Math.floor(v.currentTime / v.duration * 4) * 25; if (p && !hit[p]) { hit[p] = 1; tlTrack("vsl_" + p); } }); }
+  }
+
+  // WhatsApp de respaldo
+  document.getElementById("wa").href = "https://wa.me/" + C.WHATSAPP + "?text=" + encodeURIComponent("Hola Pedro, he descargado la guía y me gustaría reservar la sesión 1:1 gratuita.");
+
+  // Agenda Cal.com
+  if (!C.CAL_LINK) { document.getElementById("nocal").hidden = false; document.getElementById("cal").style.minHeight = "0"; return; }
+  (function (C, A, L) { let p = function (a, ar) { a.q.push(ar); }; let d = C.document; C.Cal = C.Cal || function () { let cal = C.Cal; let ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { const api = function () { p(api, arguments); }; const namespace = ar[1]; api.q = api.q || []; if (typeof namespace === "string") { cal.ns[namespace] = cal.ns[namespace] || api; p(cal.ns[namespace], ar); p(cal, ["initNamespace", namespace]); } else p(cal, ar); return; } p(cal, ar); }; })(window, "https://app.cal.com/embed/embed.js", "init");
+  Cal("init", "sesion", { origin: "https://cal.com" });
+  Cal.ns.sesion("inline", {
+    elementOrSelector: "#cal",
+    calLink: C.CAL_LINK,
+    config: { layout: "month_view", theme: "light", name: lead.nombre || n || "", email: lead.email || "", smsReminderNumber: lead.telefono || "", "metadata[titular]": window.TL_TITULAR || "" }
+  });
+  Cal.ns.sesion("ui", { theme: "light", cssVarsPerTheme: { light: { "cal-brand": "#D7192A" } }, hideEventTypeDetails: false, layout: "month_view" });
+  Cal.ns.sesion("on", { action: "bookingSuccessful", callback: function () {
+    tlTrack("llamada_reservada");
+    tlPixel("Schedule", { content_name: "sesion_1a1" });
+  }});
+})();
+</script>
+</body>
+</html>
