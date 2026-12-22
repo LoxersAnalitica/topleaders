@@ -3,22 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Tu guía está en camino · Top Leaders Real Estate</title>
+<title>Tu guía está en marcha · Top Leaders Real Estate</title>
 <meta name="robots" content="noindex">
 <link rel="icon" href="/img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/styles.css">
 <style>
-.steps{display:flex;gap:10px;justify-content:center;margin:0 0 26px;flex-wrap:wrap}
-.step{font-size:12.5px;font-weight:800;letter-spacing:1px;text-transform:uppercase;padding:8px 14px;border-radius:99px;border:1.5px solid var(--line);color:var(--g2)}
-.step.done{border-color:#2f7d4a;color:#7fd39a}
-.step.now{background:var(--r);border-color:var(--r);color:#fff}
 .ty{text-align:center;max-width:980px;margin:0 auto}
 .ty h1{font-size:clamp(28px,4.2vw,46px);line-height:1.08;font-weight:900;margin:10px 0 14px}
-.ty h1 span{color:var(--r)}
+.ty h1 span,.who-txt h2 span{color:var(--r)}
+.who-txt h2{font-size:clamp(26px,3.4vw,38px);line-height:1.12;font-weight:900;margin:0 0 14px}
+.who-txt h2 span{display:block}
 .ty .sub{font-size:18px;color:#d8d8d8;margin:0 auto 28px;max-width:640px}
-.vsl{aspect-ratio:16/9;background:#000;border-radius:12px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.vsl{aspect-ratio:16/9;margin-top:26px;background:#000;border-radius:12px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px rgba(0,0,0,.5)}
 .vsl iframe,.vsl video{width:100%;height:100%;border:0;display:block}
 .gets{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:30px 0 0;text-align:left}
 .gets div{background:var(--k3);border-radius:10px;padding:18px;font-size:14.5px;color:#ddd}
@@ -29,13 +27,12 @@
 .dl{display:flex;align-items:center;justify-content:space-between;gap:18px;background:var(--soft);border-radius:12px;padding:20px 22px;max-width:820px;margin:0 auto}
 .dl img{width:64px;border-radius:3px;box-shadow:0 8px 18px rgba(0,0,0,.2)}
 .dl .btn{width:auto;margin:0;padding:13px 20px;font-size:15px;background:var(--k);box-shadow:none}
-.who{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center;text-align:left;margin:6px 0 52px}
+.who{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center;text-align:left;margin:52px 0 44px}
 .who-img{display:flex;justify-content:center}
 .frame{position:relative;width:100%;max-width:330px}
 .frame:before{content:"";position:absolute;inset:0;transform:translate(14px,14px);border:2px solid var(--r);border-radius:14px}
 .frame img{position:relative;width:100%;border-radius:14px;box-shadow:0 30px 70px rgba(0,0,0,.55)}
 .who-txt{padding-bottom:0}
-.who-txt h1{margin-top:0}
 @media (max-width:900px){.who{grid-template-columns:1fr;gap:30px;text-align:center}.frame{max-width:210px}.who-txt .btn{margin:0 auto!important}}
 @media (max-width:900px){.gets{grid-template-columns:1fr}.dl{flex-direction:column;text-align:center}}
 </style>
@@ -50,19 +47,22 @@
 
 <main class="hero" style="padding-bottom:30px"><div class="wrap" style="display:block;padding-top:40px">
   <div class="ty">
-    <div class="steps"><span class="step done">✓ Guía enviada</span><span class="step now">Paso 2: tu sesión 1:1</span></div>
-    <div class="k" id="hola">Tu guía va de camino a tu email y tu WhatsApp</div>
-    <div class="who">
-      <div class="who-img"><div class="frame"><img src="/img/pedro-retrato.jpg" alt="Pedro Pablo Castro"></div></div>
-      <div class="who-txt">
-        <h1>Antes de leerla: <span>¿te ayudo a aplicarla a tu zona?</span></h1>
-        <p class="sub">Soy Pedro. Reserva una sesión 1:1 gratuita de 30 minutos conmigo. Miramos cómo estás captando hoy y qué cambiar para que te lleguen más propietarios y los firmes en exclusiva.</p>
-        <a class="btn" href="#agenda" data-track="cta_ir_agenda_top" style="max-width:340px;margin:0">Elegir día y hora →</a>
-        <p style="margin:12px 0 0;font-size:14.5px;font-weight:700;color:#d8d8d8">Déjate la tarjeta en casa: no te venderemos nada.</p>
-      </div>
+    <div id="intro">
+      <div class="k" id="hola">Gracias por descargarla</div>
+      <h1>Tu guía está en marcha <span id="gancho">Te llega al email en unos minutos</span></h1>
     </div>
 
     <div class="vsl" id="vsl" hidden></div>
+
+    <div class="who">
+      <div class="who-img"><div class="frame"><img src="/img/pedro-retrato.jpg" alt="Pedro Pablo Castro"></div></div>
+      <div class="who-txt">
+        <h2>Reserva tu llamada 1 a 1 gratuita <span>de asesoramiento</span></h2>
+        <p class="sub">Soy Pedro. En 30 minutos miramos cómo estás captando hoy y qué cambiar para que te lleguen más propietarios y los firmes en exclusiva.</p>
+        <a class="btn" href="#agenda" data-track="cta_ir_agenda_top" style="max-width:340px;margin:0">Elegir día y hora →</a>
+        <p style="margin:12px 0 0;font-size:14.5px;font-weight:700;color:#d8d8d8">(Déjate la tarjeta en casa, porque no te vamos a vender nada)</p>
+      </div>
+    </div>
 
     <div class="gets">
       <div><b>Tu diagnóstico</b>De dónde te llegan hoy los propietarios y dónde se te escapan las exclusivas.</div>
@@ -99,15 +99,14 @@
   var C = window.TL_CONFIG || {}, qs = new URLSearchParams(location.search);
   var lead = {}; try { lead = JSON.parse(sessionStorage.getItem("tl_lead") || "{}"); } catch (e) {}
   var n = qs.get("n") || (lead.nombre || "").split(" ")[0];
-  if (n) document.getElementById("hola").textContent = n + ", tu guía va de camino a tu email y tu WhatsApp";
-  if (qs.get("src") === "pdf" || qs.get("src") === "wa") {
-    document.querySelector(".steps").hidden = true;
-    document.getElementById("hola").textContent = "Sesión 1:1 gratuita · 30 minutos";
-  }
+  if (n) document.getElementById("hola").textContent = "Gracias, " + n;
+  var soloReserva = ["pdf", "wa", "email"].indexOf(qs.get("src")) > -1; // ya tienen la guía: van directos a reservar
+  if (soloReserva) document.getElementById("intro").hidden = true;
   tlTrack("gracias_vista", { src: qs.get("src") || "form" });
 
   // Vídeo
-  if (C.VSL_URL) {
+  if (C.VSL_URL && !soloReserva) {
+    document.getElementById("gancho").textContent = "Mira este vídeo para sacarle el máximo provecho";
     var box = document.getElementById("vsl"); box.hidden = false;
     box.innerHTML = /\.mp4($|\?)/.test(C.VSL_URL)
       ? '<video src="' + C.VSL_URL + '" controls playsinline preload="metadata"></video>'
