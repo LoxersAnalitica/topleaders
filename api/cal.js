@@ -9,6 +9,7 @@
 // con el mismo "secret" que la variable CAL_WEBHOOK_SECRET de Vercel.
 const crypto = require("crypto");
 const { kommo, findContactByEmail, leadsOfContactInPipeline, addNote, readRaw } = require("./_kommo");
+const { marcarLlamada } = require("./_brevo");
 
 const ST = {
   agendada: () => Number(process.env.KOMMO_STATUS_LLAMADA || 116062108),
@@ -51,9 +52,13 @@ module.exports = async (req, res) => {
   const uid = p.uid || p.bookingUid || (p.booking && p.booking.uid) || "";
   const cuando = p.startTime ? fmt(p.startTime) : "-";
 
+  let salida = null;
+
   try {
     const contact = email ? await findContactByEmail(email) : null;
     let lead = contact ? (await leadsOfContactInPipeline(contact, P))[0] : null;
+    // Al reservar se corta la secuencia de emails, solo a quien ya era lead. En paralelo, para no retrasar Kommo.
+    if (ev === "BOOKING_CREATED" && lead) salida = marcarLlamada(email).catch(e => console.error(e));
     if (!lead) lead = await leadByUid(uid, P);
     const cerrada = lead && CERRADAS().includes(Number(lead.status_id));
 
@@ -116,5 +121,7 @@ module.exports = async (req, res) => {
   } catch (e) {
     console.error(e);
     return res.status(500).json({ ok: false });
+  } finally {
+    await salida;
   }
 };
