@@ -4,6 +4,7 @@
 // se disparan al entrar el lead en esa etapa.
 const { kommo, findContactByEmail, leadsOfContactInPipeline, addNote, readJson } = require("./_kommo");
 const { altaGuia } = require("./_brevo");
+const { ETAPA } = require("./_programa");
 
 module.exports = async (req, res) => {
   if (req.method !== "POST") return res.status(405).json({ ok: false });
@@ -34,6 +35,9 @@ async function aKommo({ email, nombre, tel, perfil, o, titular }) {
   if (contact) {
     const prev = await leadsOfContactInPipeline(contact, P);
     if (prev.length) { // ya estaba: no duplicamos, dejamos nota
+      // Si solo estaba en la lista de espera, pasa a "Guía descargada" para que Kommo le mande la guía.
+      if (String(prev[0].status_id) === ETAPA.lista)
+        await kommo(`/leads/${prev[0].id}`, { method: "PATCH", body: JSON.stringify({ status_id: Number(S) }) });
       await addNote(prev[0].id, `Ha vuelto a descargar la guía (${new Date().toLocaleString("es-ES", { timeZone: "Europe/Madrid" })}).`);
       return { ok: true, lead: prev[0].id, repetido: true };
     }
