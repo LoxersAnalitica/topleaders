@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lista de espera del programa · Top Leaders Real Estate</title>
+<meta name="description" content="Apúntate y recibe el enlace para solicitar plaza 24 horas antes de que abran las inscripciones.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Lista de espera · Programa de 90 días">
+<meta property="og:description" content="Recibe el enlace para solicitar plaza 24 horas antes que nadie.">
+<link rel="icon" href="/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+<style>
+.hero{overflow:clip} /* con hidden, el móvil desplaza la página de lado al cambiar de paso */
+.card h2,.card .mini{padding-right:0}
+.fechas{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:14px;max-width:520px}
+.fechas li{display:grid;grid-template-columns:92px 1fr;gap:16px;align-items:center;font-size:15.5px;color:#d8d8d8;font-weight:500}
+.fechas b{background:var(--k3);border-left:3px solid var(--r);border-radius:6px;color:#fff;font-weight:800;padding:9px 12px;font-size:14.5px;white-space:nowrap}
+.fechas li:first-child{color:#fff;font-weight:700}
+.fechas li:first-child b{background:var(--r)}
+#hecho{outline:none}
+#hecho p{font-size:15.5px;color:#444;margin:12px 0 0}
+@media (max-width:900px){.hero .wrap{gap:22px}.card{margin-top:0}.hero .sub{margin-bottom:0}.solo-pc{display:none}}
+@media (min-width:901px){.solo-movil{display:none}}
+</style>
+<script src="/config.js"></script>
+<script src="/tl.js"></script>
+</head>
+<body style="background:var(--k)">
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="/" aria-label="Top Leaders Real Estate"><span class="l1">TOP&#160;LE<svg viewBox="0 0 84 80" aria-hidden="true"><path fill-rule="evenodd" fill="#D7192A" d="M0 80 L42 0 L84 80 L64 80 L42 37 L20 80 Z"/><rect x="35" y="54" width="14" height="26" fill="#D7192A"/></svg>DERS</span><span class="l2">REAL ESTATE</span></a>
+  <div class="badge"><b>Lista de espera</b> · Programa de 90 días</div>
+</div></header>
+
+<main>
+<div class="hero"><div class="wrap">
+  <div>
+    <div class="k">Programa de 90 días</div>
+    <h1>El 7 de enero abro inscripciones. <span>Entra 24 horas antes que nadie</span></h1>
+    <p class="sub">Es el programa para captar propietarios de forma recurrente, sin puerta fría, y firmarlos en exclusiva. Déjame tus datos y te mando el enlace el día 6.</p>
+    <ul class="fechas solo-pc">
+      <li><b>6 enero</b>Recibes el enlace para solicitar plaza</li>
+      <li><b>7 enero</b>Se abren las inscripciones para todos</li>
+      <li><b>13 enero</b>Se cierran a las 23:59</li>
+      <li><b>15 enero</b>Arranca el grupo</li>
+    </ul>
+  </div>
+
+  <form class="card" id="form" novalidate>
+    <h2>Apúntate a la lista</h2>
+    <p class="mini">Es gratis y no te compromete a nada.</p>
+    <label for="nombre">Nombre</label>
+    <input id="nombre" name="nombre" autocomplete="given-name" required placeholder="Tu nombre">
+    <label for="email">Email</label>
+    <input id="email" name="email" type="email" autocomplete="email" required placeholder="tu@email.com">
+    <label for="tel">WhatsApp</label>
+    <div class="row2">
+      <input id="pref" name="pref" value="+34" aria-label="Prefijo" inputmode="tel">
+      <input id="tel" name="tel" type="tel" autocomplete="tel-national" inputmode="tel" required placeholder="600 000 000">
+    </div>
+    <p class="legal"><input type="checkbox" id="ok" required><label for="ok" style="margin:0;font-weight:500;color:#777">Acepto la <a href="/privacidad" target="_blank">política de privacidad</a> y que Top Leaders Real Estate me avise por email y WhatsApp de la apertura del programa.</label></p>
+    <button class="btn" id="go" type="submit">Avísame antes que a nadie</button>
+    <div class="err" id="err" role="alert"></div>
+  </form>
+
+  <div class="card" id="hecho" tabindex="-1" hidden>
+    <div class="k">Hecho</div>
+    <h2 id="hola" style="margin-top:8px">Ya estás en la lista</h2>
+    <p>El <b>miércoles 6 de enero a las 10:00</b> te mando el enlace para solicitar plaza. Para el resto abre el jueves 7.</p>
+    <p>¿Aún no tienes la guía con las 50 objeciones de los propietarios? Es gratis.</p>
+    <a class="btn" href="/" data-track="lista_a_guia">Descargar la guía →</a>
+  </div>
+  <ul class="fechas solo-movil">
+      <li><b>6 enero</b>Recibes el enlace para solicitar plaza</li>
+      <li><b>7 enero</b>Se abren las inscripciones para todos</li>
+      <li><b>13 enero</b>Se cierran a las 23:59</li>
+      <li><b>15 enero</b>Arranca el grupo</li>
+    </ul>
+</div></div>
+</main>
+
+<footer><div class="wrap">
+  <span>© 2026 Top Leaders Real Estate · Pedro Castro Marketing Inmobiliario</span>
+  <span><a href="/privacidad">Privacidad y aviso legal</a></span>
+</div></footer>
+
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var f = $("form"), go = $("go"), err = $("err"), txt = go.textContent, started = false;
+  f.addEventListener("focusin", function () { if (!started) { started = true; tlTrack("lista_form_start"); } });
+
+  function fallo(m) { err.textContent = m; err.style.display = "block"; }
+
+  f.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var v = function (id) { return $(id).value.trim(); };
+    var tel = (v("pref") + v("tel")).replace(/[^\d+]/g, "");
+    var bad = [];
+    if (v("nombre").length < 2) bad.push("nombre");
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v("email"))) bad.push("email");
+    if (v("tel").replace(/\D/g, "").length < 7) bad.push("tel");
+    if (!$("ok").checked) bad.push("ok");
+    ["nombre", "email", "tel"].forEach(function (id) { $(id).style.borderColor = bad.indexOf(id) > -1 ? "#D7192A" : ""; });
+    if (bad.length) {
+      tlTrack("lista_form_error", { campos: bad.join(",") });
+      return fallo(bad.length === 1 && bad[0] === "ok" ? "Marca la casilla para que pueda avisarte." : "Revisa los campos marcados.");
+    }
+    err.style.display = "none";
+    go.disabled = true; go.textContent = "Enviando…";
+    var data = { nombre: v("nombre"), email: v("email").toLowerCase(), telefono: tel, acepta: true, origen: window.TL_SRC };
+
+    fetch("/api/lista", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(data), keepalive: true })
+      .then(function (r) { return r.json(); })
+      .then(function (r) {
+        if (!r.ok) throw new Error("no guardado");
+        try { if (window.posthog && posthog.identify) posthog.identify(data.email, { email: data.email, name: data.nombre }); } catch (x) {}
+        tlTrack("lista_apuntado");
+        $("hola").textContent = "Ya estás en la lista, " + data.nombre.split(" ")[0];
+        f.hidden = true; $("hecho").hidden = false; $("hecho").focus();
+        $("hecho").scrollIntoView({ block: "center" });
+      })
+      .catch(function () { // aquí sí avisamos: si no se guarda, no recibiría el enlace
+        tlTrack("lista_error_envio");
+        go.disabled = false; go.textContent = txt;
+        fallo("No se ha podido guardar. Prueba otra vez o escríbeme LISTA por Instagram.");
+      });
+  });
+})();
+</script>
+</body>
+</html>
