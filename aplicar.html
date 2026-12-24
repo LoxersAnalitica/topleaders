@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Solicita tu plaza · Top Leaders Real Estate</title>
+<meta name="description" content="Solicita tu plaza en el programa de 90 días. Inscripciones hasta el 13 de enero.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Solicita tu plaza · Programa de 90 días">
+<meta property="og:description" content="Unas preguntas cortas y eliges día para la llamada.">
+<link rel="icon" href="/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+<style>
+.hero{overflow:clip} /* con hidden, el móvil desplaza la página de lado al cambiar de paso */
+.sol{max-width:640px;margin:0 auto;padding-top:34px;padding-bottom:60px}
+.hero .sol{display:block}
+.sol h1{font-size:clamp(28px,4.4vw,42px);margin:12px 0 12px}
+.sol .sub{margin-bottom:26px;font-size:16.5px}
+.barra{height:6px;border-radius:3px;background:#ececec;overflow:hidden;margin-bottom:8px}
+.barra i{display:block;height:100%;width:0;background:var(--r);transition:width .25s}
+.num{font-size:12.5px;font-weight:700;color:#777;margin:0 0 16px}
+.paso{border:0;padding:0;margin:0;min-width:0}
+.paso legend{font-size:21px;line-height:1.25;font-weight:900;padding:0;margin:0 0 14px;outline:none}
+.ay{font-size:14.5px;color:#555;margin:-4px 0 14px}
+.op{display:flex;align-items:center;gap:12px;margin:0 0 10px;padding:15px 16px;border:1.5px solid #dcdcdc;border-radius:9px;font-size:16px;font-weight:600;color:var(--ink);cursor:pointer}
+.op:hover,.op:focus-within{border-color:var(--r)}
+.op input{width:18px;height:18px;flex:none;margin:0;accent-color:var(--r)}
+.op:has(:checked){border-color:var(--r);background:#fdf1f2}
+textarea{width:100%;font:inherit;font-size:16px;padding:13px 14px;border:1.5px solid #dcdcdc;border-radius:8px;outline:none;resize:vertical}
+textarea:focus{border-color:var(--r)}
+.nav{display:flex;gap:12px;align-items:center}
+.nav .atras{white-space:nowrap;flex:none;background:none;border:0;font:inherit;font-weight:700;font-size:15px;color:#555;cursor:pointer;padding:12px 4px;margin-top:18px}
+.fin h2{padding-right:0;font-size:24px}
+.fin p{font-size:16px;color:#444;margin:12px 0 0}
+#cal{min-height:640px;margin-top:18px}
+[hidden]{display:none!important}
+</style>
+<script src="/config.js"></script>
+<script src="/tl.js"></script>
+</head>
+<body style="background:var(--k)">
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="/" aria-label="Top Leaders Real Estate"><span class="l1">TOP&#160;LE<svg viewBox="0 0 84 80" aria-hidden="true"><path fill-rule="evenodd" fill="#D7192A" d="M0 80 L42 0 L84 80 L64 80 L42 37 L20 80 Z"/><rect x="35" y="54" width="14" height="26" fill="#D7192A"/></svg>DERS</span><span class="l2">REAL ESTATE</span></a>
+  <div class="badge"><b>Solicitud de plaza</b> · Programa de 90 días</div>
+</div></header>
+
+<main class="hero"><div class="wrap sol">
+  <div id="intro">
+    <div class="k">Programa de 90 días</div>
+    <h1>Solicita tu plaza</h1>
+    <p class="sub">Respondes siete preguntas cortas y eliges día para una llamada conmigo. Si encaja, reservas tu plaza. Las inscripciones cierran el miércoles 13 de enero a las 23:59.</p>
+  </div>
+
+  <form class="card" id="form" novalidate>
+    <div class="barra"><i id="barra"></i></div>
+    <p class="num" id="num"></p>
+    <fieldset class="paso" data-id="perfil" hidden><legend>¿Cómo trabajas?</legend><label class="op"><input type="radio" name="perfil" value="Agente inmobiliario independiente"><span>Agente inmobiliario independiente</span></label><label class="op"><input type="radio" name="perfil" value="Agente en una agencia o franquicia"><span>Agente en una agencia o franquicia</span></label><label class="op"><input type="radio" name="perfil" value="Dueño o director de agencia"><span>Dueño o director de agencia</span></label></fieldset>
+    <fieldset class="paso" data-id="pais" hidden><legend>¿Desde qué país trabajas?</legend><label class="op"><input type="radio" name="pais" value="España"><span>España</span></label><label class="op"><input type="radio" name="pais" value="México"><span>México</span></label><label class="op"><input type="radio" name="pais" value="Colombia"><span>Colombia</span></label><label class="op"><input type="radio" name="pais" value="Argentina"><span>Argentina</span></label><label class="op"><input type="radio" name="pais" value="Otro"><span>Otro</span></label></fieldset>
+    <fieldset class="paso" data-id="captaciones" hidden><legend>¿Cuántas captaciones firmas al mes?</legend><label class="op"><input type="radio" name="captaciones" value="0"><span>0</span></label><label class="op"><input type="radio" name="captaciones" value="1–2"><span>1–2</span></label><label class="op"><input type="radio" name="captaciones" value="3–5"><span>3–5</span></label><label class="op"><input type="radio" name="captaciones" value="Más de 5"><span>Más de 5</span></label></fieldset>
+    <fieldset class="paso" data-id="exclusivas" hidden><legend>¿Cuántas de ellas son en exclusiva?</legend><label class="op"><input type="radio" name="exclusivas" value="Ninguna"><span>Ninguna</span></label><label class="op"><input type="radio" name="exclusivas" value="Menos de la mitad"><span>Menos de la mitad</span></label><label class="op"><input type="radio" name="exclusivas" value="Más de la mitad"><span>Más de la mitad</span></label><label class="op"><input type="radio" name="exclusivas" value="Todas"><span>Todas</span></label></fieldset>
+    <fieldset class="paso" data-id="freno" hidden><legend>¿Qué es lo que más te frena ahora mismo?</legend><p class="ay">Con una o dos frases basta. Lo leo antes de la llamada.</p><textarea id="freno" rows="4" maxlength="600" aria-label="Qué te frena" placeholder="Por ejemplo: hago visitas, pero no me firman la exclusiva"></textarea></fieldset>
+    <fieldset class="paso" data-id="inversion" hidden><legend>¿Estás dispuesto a invertir al menos 500 € para multiplicar tus captaciones?</legend><label class="op"><input type="radio" name="inversion" value="Sí"><span>Sí</span></label><label class="op"><input type="radio" name="inversion" value="Ahora no"><span>Ahora no</span></label></fieldset>
+    <fieldset class="paso" data-id="tiempo" hidden><legend>¿Puedes dedicarle 3 horas a la semana desde el 15 de enero?</legend><label class="op"><input type="radio" name="tiempo" value="Sí"><span>Sí</span></label><label class="op"><input type="radio" name="tiempo" value="No"><span>No</span></label></fieldset>
+    <fieldset class="paso" data-id="datos" hidden><legend>¿Dónde te escribo?</legend>
+      <label for="nombre">Nombre</label><input id="nombre" autocomplete="given-name" placeholder="Tu nombre">
+      <label for="email">Email</label><input id="email" type="email" autocomplete="email" placeholder="tu@email.com">
+      <label for="tel">WhatsApp</label><div class="row2"><input id="pref" value="+34" aria-label="Prefijo" inputmode="tel"><input id="tel" type="tel" autocomplete="tel-national" inputmode="tel" placeholder="600 000 000"></div>
+      <p class="legal"><input type="checkbox" id="ok"><label for="ok" style="margin:0;font-weight:500;color:#777">Acepto la <a href="/privacidad" target="_blank">política de privacidad</a> y que Top Leaders Real Estate me contacte por email y WhatsApp sobre el programa.</label></p>
+    </fieldset>
+    <div class="err" id="err" role="alert"></div>
+    <div class="nav"><button class="atras" id="atras" type="button">← Atrás</button><button class="btn" id="go" type="submit">Siguiente</button></div>
+  </form>
+
+  <div class="card fin" id="si" tabindex="-1" hidden>
+    <h2>Elige día y hora para la llamada</h2>
+    <p>Son 30 minutos por videollamada. Vemos tu caso y te digo si el programa es para ti.</p>
+    <div id="cal"></div>
+  </div>
+
+  <div class="card fin" id="no" tabindex="-1" hidden>
+    <h2>No pasa nada</h2>
+    <p>Esta guía gratuita te ayudará a captar más en tu situación: las 50 objeciones de los propietarios y cómo responder a cada una.</p>
+    <a class="btn" href="/guia-50-objeciones.pdf" target="_blank" data-track="aplicar_a_guia">Descargar la guía gratis</a>
+  </div>
+
+  <div class="card fin" id="cerrado" hidden>
+    <h2>Las inscripciones están cerradas</h2>
+    <p>El grupo arranca el 15 de enero. Escríbeme por Instagram si quieres que te avise de la siguiente edición.</p>
+  </div>
+</div></main>
+
+<footer><div class="wrap">
+  <span>© 2026 Top Leaders Real Estate · Pedro Castro Marketing Inmobiliario</span>
+  <span><a href="/privacidad">Privacidad y aviso legal</a></span>
+</div></footer>
+
+<script>
+(function () {
+  var CIERRE = new Date("2027-01-14T00:00:00+01:00"); // miércoles 13 a las 23:59, hora de España
+  var $ = function (id) { return document.getElementById(id); }, C = window.TL_CONFIG || {};
+  if (new Date() >= CIERRE) { $("form").hidden = true; $("intro").hidden = true; $("cerrado").hidden = false; return tlTrack("aplicar_cerrado"); }
+
+  var pasos = [].slice.call(document.querySelectorAll(".paso")), n = 0, r = {};
+  var PREF = { "España": "+34", "México": "+52", "Colombia": "+57", "Argentina": "+54", "Otro": "+" };
+
+  function ver(i, foco) {
+    n = i;
+    pasos.forEach(function (p, k) { p.hidden = k !== i; });
+    $("barra").style.width = (i + 1) / pasos.length * 100 + "%";
+    $("num").textContent = i < pasos.length - 1 ? "Pregunta " + (i + 1) + " de " + (pasos.length - 1) : "Último paso";
+    $("atras").hidden = i === 0; $("err").style.display = "none";
+    $("go").textContent = i === pasos.length - 1 ? "Enviar mi solicitud" : "Siguiente";
+    if (foco) { var l = pasos[i].querySelector("legend"); l.tabIndex = -1; l.focus({ preventScroll: true }); $("form").scrollIntoView({ block: "nearest" }); }
+  }
+  function fallo(m) { $("err").textContent = m; $("err").style.display = "block"; }
+  function valor(id) {
+    if (id === "freno") return $("freno").value.trim();
+    var m = document.querySelector('input[name="' + id + '"]:checked'); return m ? m.value : "";
+  }
+  function siguiente() {
+    var id = pasos[n].dataset.id, v = valor(id);
+    if (!v) return fallo(id === "freno" ? "Escribe una frase para seguir." : "Elige una opción para seguir.");
+    r[id] = v; tlTrack("aplicar_paso", { paso: id });
+    if (id === "pais") $("pref").value = PREF[v];
+    ver(n + 1, true);
+  }
+
+  $("atras").addEventListener("click", function () { ver(n - 1, true); });
+  $("form").addEventListener("submit", function (e) { e.preventDefault(); n < pasos.length - 1 ? siguiente() : enviar(); });
+
+  function enviar() {
+    var v = function (id) { return $(id).value.trim(); }, bad = [];
+    if (v("nombre").length < 2) bad.push("nombre");
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v("email"))) bad.push("email");
+    if (v("tel").replace(/\D/g, "").length < 7) bad.push("tel");
+    if (!/\d/.test(v("pref"))) bad.push("pref");
+    if (!$("ok").checked) bad.push("ok");
+    ["nombre", "email", "tel", "pref"].forEach(function (id) { $(id).style.borderColor = bad.indexOf(id) > -1 ? "#D7192A" : ""; });
+    if (bad.length) return fallo(bad.length === 1 && bad[0] === "ok" ? "Marca la casilla para que pueda escribirte." : bad[0] === "pref" ? "Pon el prefijo de tu país." : "Revisa los campos marcados.");
+    $("err").style.display = "none"; $("go").disabled = true; $("go").textContent = "Enviando…";
+    var d = { nombre: v("nombre"), email: v("email").toLowerCase(), telefono: (v("pref") + v("tel")).replace(/[^\d+]/g, ""), acepta: true, respuestas: r, origen: window.TL_SRC };
+    fetch("/api/aplicar", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(d), keepalive: true })
+      .then(function (x) { return x.json(); })
+      .then(function (x) {
+        if (!x.ok) throw new Error("no guardado");
+        try { if (window.posthog && posthog.identify) posthog.identify(d.email, { email: d.email, name: d.nombre }); } catch (e) {}
+        tlTrack("aplicar_enviada", { apto: x.apto, inversion: r.inversion, pais: r.pais });
+        $("form").hidden = true; $("intro").hidden = true;
+        var fin = $(x.apto ? "si" : "no"); fin.hidden = false; fin.focus({ preventScroll: true }); scrollTo(0, 0);
+        if (x.apto) agenda(d);
+      })
+      .catch(function () {
+        tlTrack("aplicar_error_envio");
+        $("go").disabled = false; $("go").textContent = "Enviar mi solicitud";
+        fallo("No se ha podido enviar. Prueba otra vez en un momento.");
+      });
+  }
+
+  function agenda(d) {
+  (function (C, A, L) { let p = function (a, ar) { a.q.push(ar); }; let d = C.document; C.Cal = C.Cal || function () { let cal = C.Cal; let ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { const api = function () { p(api, arguments); }; const namespace = ar[1]; api.q = api.q || []; if (typeof namespace === "string") { cal.ns[namespace] = cal.ns[namespace] || api; p(cal.ns[namespace], ar); p(cal, ["initNamespace", namespace]); } else p(cal, ar); return; } p(cal, ar); }; })(window, "https://app.cal.com/embed/embed.js", "init");
+    Cal("init", "programa", { origin: "https://cal.com" });
+    Cal.ns.programa("inline", { elementOrSelector: "#cal", calLink: C.CAL_LINK, config: { layout: "month_view", theme: "light", name: d.nombre, email: d.email, smsReminderNumber: d.telefono } });
+    Cal.ns.programa("ui", { theme: "light", cssVarsPerTheme: { light: { "cal-brand": "#D7192A" } }, hideEventTypeDetails: true, layout: "month_view" });
+    Cal.ns.programa("on", { action: "bookingSuccessful", callback: function () { tlTrack("llamada_reservada", { desde: "aplicar" }); tlPixel("Schedule", { content_name: "programa_enero" }); } });
+  }
+
+  ver(0);
+})();
+</script>
+</body>
+</html>
